@@ -25,4 +25,5 @@ urlpatterns = [
     path('', store_views.home, name='home'),
     path('accounts/', include(('accounts.urls', 'accounts'), namespace='accounts')),
     path('store/', include(('store.urls','store'), namespace = 'store')),
+    path('cart/', include(('carts.urls', 'carts'), namespace='cart')),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT )
